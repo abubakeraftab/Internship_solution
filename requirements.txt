@@ -1,0 +1,11 @@
+pandas
+nltk
+translators
+deepl
+googletrans==4.0.0-rc1
+arabic_reshaper
+python-bidi
+camel-tools
+matplotlib
+sentence_transformers
+python-dotenv
